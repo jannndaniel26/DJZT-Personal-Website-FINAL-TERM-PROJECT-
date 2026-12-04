@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- PAGE TITLE AND DESCRIPTION-->
+  <title>Daniel Jan Tabios | Aspiring Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Daniel Jan Tabios, Aspiring Full-Stack Developer/Software Engineer.">
+
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVIGATION BAR-->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__brand">DJZT.</a>
+
+      <ul class="nav__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- BACKGROUND THEME. AUTO/LIGHT/DARK -->
+      <!-- THEME SWITCHER: row of color swatches -->
+
+      <fieldset class="theme-switcher">
+        <legend class="visually-hidden">Choose a color theme</legend>
+
+        <input type="radio" name="theme" id="theme-auto" class="visually-hidden" checked>
+        <label for="theme-auto" class="swatch swatch--auto" title="Auto (system)"><span class="visually-hidden">Auto</span></label>
+
+        <input type="radio" name="theme" id="theme-light" class="visually-hidden">
+        <label for="theme-light" class="swatch swatch--light" title="Light"><span class="visually-hidden">Light</span></label>
+
+        <input type="radio" name="theme" id="theme-dark" class="visually-hidden">
+        <label for="theme-dark" class="swatch swatch--dark" title="Dark"><span class="visually-hidden">Dark</span></label>
+
+      </fieldset>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME PAGE -->
+    <section id="home" class="section hero">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Hello, I'm</p>
+        <h1 class="hero__name">Daniel Jan Tabios</h1>
+        <p class="hero__title">Your future Full-Stack Developer/Software Engineer</p>
+        <p class="hero__tagline">
+          Still learning, always building. I figure things out and finish them!  <!-- EDIT -->
+        </p>
+        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+        <a href="#skills" class="btn btn--ghost">My Skills</a>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section__title">About Me</h2>
+        <div class="about">
+          <img src="IMAGES/PFPnidj2.jpg" alt="Photo of Daniel Jan Tabios" class="about__photo">
+
+          <div class="about__text">
+            <p>
+              Hi! Daniel Jan here. I enjoy embarking on adventures, whether they are academic or personal.
+              I am motivated to overcome my obstacles every day by my dreams and loved ones.
+            </p>
+            <p>
+              I'm a Computer Science student building web projects with HTML, CSS and JavaScript, and programming in C++, Python and Java. 
+              I'm sharpening my problem-solving and system design skills on the way to becoming a Full-Stack Developer. 
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS (grouped by category) -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <div class="grid grid--3">
+
+          <article class="card">
+            <h3 class="card__title">Technical</h3>
+            <ul class="tags">
+              <li>🌐 HTML</li>
+              <li>🎨 CSS</li>
+              <li>⚡ JavaScript</li>
+              <li>⚙️ C++</li>
+              <li>🐍 Python</li>
+              <li>☕ Java</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Soft Skills</h3>
+            <ul class="tags">
+              <li>Leadership</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Problem Solving</li>
+              <li>Time Management</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Tools</h3>
+            <ul class="tags">
+              <li>VS Code</li>
+              <li>Git &amp; GitHub</li>
+              
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+         <!-- FOR EDITING! (*finalization): for each card, replace the thumbnail placeholder with
+         <img src="images/project-1.jpg" alt="Project 1 image" class="project__thumb">
+         then update the title, description, and link. -->
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title">Projects</h2>
+        <div class="grid grid--3">
+
+          <article class="card project">
+            <img src="IMAGES/PROJECTTMBNL2.jpg" alt="Project 1 image" class="project__thumb">
+            <div class="project__body">
+              <h3 class="card__title">Personal Website Project</h3>
+              <p>A responsive personal portfolio website to showcase my Self, Skills, Projects, Hobbies, and Contacts.</p>
+              <a href="#" class="link">View project &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project">
+            <img src="IMAGES/PROJECTTMBNL1.jpg" alt="Project 1 image" class="project__thumb">
+            <div class="project__body">
+              <h3 class="card__title">OOP Project</h3>
+              <p>An interactive game designed to promote local tourist spots through structured gameplay.</p>
+              <a href="#" class="link">View project &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="project__thumb placeholder" role="img" aria-label="Project thumbnail placeholder">16:9</div>
+            <div class="project__body">
+              <h3 class="card__title">On Progress</h3>
+              <p>PROJECT DESCRIPTION</p>
+              <a href="#" class="link">View project &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBBIES -->
+    <section id="hobbies" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Hobbies</h2>
+        <div class="grid grid--4">
+
+          <article class="card hobbies">
+            <span class="hobbies__icon" aria-hidden="true">💪🏽</span>
+            <h3 class="card__title">Physical</h3>
+            <p>Weightlifting and Cycling to build discipline, stay energized, and clear my head.</p>
+          </article>
+
+          <article class="card hobbies">
+            <span class="hobbies__icon" aria-hidden="true">👨🏽‍💻</span>
+            <h3 class="card__title">Intellectual</h3>
+            <p>Exploring new tools and solving complex coding challenges.</p>
+          </article>
+
+          <article class="card hobbies">
+            <span class="hobbies__icon" aria-hidden="true">📷</span>
+            <h3 class="card__title">Creative</h3>
+            <p>Photography and video editing</p>
+          </article>
+
+          <article class="card hobbies">
+            <span class="hobbies__icon" aria-hidden="true">👥</span>
+            <h3 class="card__title">Social</h3>
+            <p>Evening strolls and catching up with friends over good coffee.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section__title">Contact</h2>
+        <div class="contact">
+
+          <div class="card">
+            <h3 class="card__title">Let's talk</h3>
+            <ul class="contact__list">
+              <li><strong>Email:</strong> <a href="mailto:tabiosjandaniel@gmail.com" class="link">tabiosjandaniel@gmail.com</a></li>
+              <li><strong>Phone:</strong> <a href="tel:+639071403853" class="link">+63 907 140 3853</a></li>
+              <li><strong>Location:</strong> Virac, Catanduanes, Philippines</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="card__title">Find me online</h3>
+            <ul class="socials">
+            <!-- ACCOUNT USERNAMES -->
+              <li><a href="https://github.com/jannndaniel26" class="btn btn--ghost">GitHub</a></li>
+              <li><a href="https://facebook.com/tabiosjandaniel" class="btn btn--ghost">Facebook</a></li>
+              <li><a href="https://instagram.com/danieljannn_26" class="btn btn--ghost">Instagram</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 DJZT. All rights reserved.</p>
+      <ul class="footer__links">
+        <li><a href="#home">Back to top</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
